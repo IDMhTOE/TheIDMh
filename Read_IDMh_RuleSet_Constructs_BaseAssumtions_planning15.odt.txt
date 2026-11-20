@@ -1,0 +1,521 @@
+﻿
+    1. IDMh Basics
+        1. KISS Approach
+        2. First Principles Approach
+        3. Build Up 
+        4. Not Deduced   
+        5. Pure Complex Domain
+        6. External To The Standard Model
+            1. Projects The Standard Model
+            2. Does NOT Change The Standard Model
+                1. May add to Standard Model
+                2. Only Falsification Testing tells
+            3. Rapper for the Standard Model and Beyond 
+        7. Why Of Standard Model
+        8. Geometrically Based 
+        9. Radian  Measure
+        10. Rotational Wave Vector Domain
+        11. Zero Some Symmetry Constrained  
+            1. Can Not Get Something From Nothing
+            2. Can Get Two Somethings That Sum To Nothing
+        12. Iteration Driven
+            1. Define “ONE”
+            2. Quantify The Wave
+            3. Iterative
+            4. That is IDMh 
+        13. Falsification/Validation Math Centric
+            1. Math Heavy Lifting Function of AI
+            2. Path Wave-Particle Duality
+            3. Defining the Wave Projecting The Particle
+            4. Wave-Particle Duality provides constraints, directions, patterns, rule development 
+    2. The  IDMh Is Complex Centric
+        1. The IDMh Paradigm and Structures are Pure Complex Objects
+            1. They are, Dimensionally, External to the Reals
+            2. Complex Wave Functions
+            3. ‘Wave Function Sets’ Occupy Complex Orthogonal Planes
+            4. ‘Wave Count’ Increments in Power of Two: 2^1, 2^2, 2^4, 2^8, …; Rotatte, I, Quaternion, Octonions, ….
+            5. The IDMh Projects The Standard Model From Complex Wave Functions via Wave Particle Duality via 2^1 – 2^8
+            6. Been some exploration at 2^16
+    3. IDMh Rule Set
+        1. Hoyle Paradigm
+            1. No Creation Event
+                1. Religious or Secular
+                2. Steady State Model
+            2. Core Fundamental of IDMh
+        2. Can Not Get Something From Nothing
+            1. So Definition Explicitly Excludes Creation Event
+            2. Can Get Two Somethings That Sum To Nothing
+            3. Core Fundamental of IDMh
+            4. Forces Pair Production
+                1. Pair of Two Somethings Summing to Zero
+                2. Zero Sum Symmetry: The Sum[ALL] === Zero; ZSS
+                3. ZSS Core Fundamental of IDMh
+                    1. Proven a Harsh Mistress
+                    2. Drives All
+                    3. There is more then one ‘Concept of Zero’ that must be Zero
+                    4. They are Salient as Model Locking
+                    5. Prim Zeros Salient in Gauge ‘Locking’
+        3. Each Power of Two Is an Independent Set of Complex Orthogonal Planes
+            1. Orthogonal to every other power-of-two to the “Nth” Plane
+        4. From 2^1 through 2^8 the number of ways to Sum[ALL] to Zero is Finite, limited
+            1. At 2^16, the Sedenions, the Math becomes noncommutative and nonassociative   
+            2. Thus the Complex ways of summing to Zero are “Frozen” to 2^8 
+            3. Not so with 2^16 and above where there Is More Then One Way To Sum To Zero
+            4. Lose division algebras at 2^16: Thus Alternativity; Then Rabbit Hole
+            5. IDMh at bottom of Rabbit Hole: Standing On One; And looking up. 
+        5. Have to Define ‘Something’
+            1. Requires defining ‘Nothing’ as well
+            2. Starting with two entities a ‘Something’ and a ‘Nothing’ from which can not get the Something
+            3. Are a ‘Pair’: Gives starting point
+            4. Base Pair === [Nothing, Something]
+            5. Per 2.3 need Pair Must Sum To Zero === “Nothing”
+        6. IDMh Is Irritative
+            1. Start with One and Count
+            2. Requires defining ‘One’ and ‘Count’
+            3. Count What: Orthogonality; Complex Plane(s)
+            4. Requires Defining Orthogonality
+            5. Orthogonality Defined Property Is ‘Count’
+                1. An N-Dimensional Count [[[[[[[…….]]]]]]]
+                2. A Count Is Unique to a Specific Observation
+                3. Limiting to 2^8
+                4. Covers Standard Model
+                5. Avoids delving into the Rabbet Holes of 2^16 and above
+                6. N-Dimensional Orthogonality Tree
+                7. 2^1, 2^2, 2^4, 2^8
+                8. [[ 0 ], [ 1 ]], [(1,2), (1,2)] , [ (1,2,3,4) , (1,2,3,4) , (1,2,3,4) , (1,2,3,4) ], [ (1,2,3,4,5,6,7,8) , (1,2,3,4,5,6,7,8) , (1,2,3,4,5,6,7,8) , (1,2,3,4,5,6,7,8), (1,2,3,4,5,6,7,8) , (1,2,3,4,5,6,7,8) , (1,2,3,4,5,6,7,8) , (1,2,3,4,5,6,7,8) ] , …
+                9. Need AI to: 
+                    1. 6.5.3 needs better Orthogonal N-Dimensional Orthogonality Tree analysis re Actual Structure; Need AI output same
+                    2. What presented just prototyping
+                    3. Highly recursive 
+                    4. This Where AI does the Math Heavy Lifting
+                    5. Output options: Relationship summery, Mathematica and/or Python code to generate externally; Whatever format AI thinks works best
+                10. An N-Dimensional Orthogonality Tree
+                    1. Defined Structure for Complex Wave Set - Observable Particle 
+                    2. Coupled with ZSS Possible Periotic Table for Standard Model
+                    3. Each Orthogonality Is A Complex Orthogonality 
+                    4. Complex Orthogonality Established by Wave Vector Direction and Wave Count	
+                11. [ (1,2,3,4) , (1,2,3,4) , (1,2,3,4) , (1,2,3,4) ]  === Count 1-4 orthogonal  
+            6. ‘Wave Count’ Is Base Orthogonally: The number of Iterations of “One”; At 2^8 Four Orthogonal Rotations/Observations, Eight Wave Count
+            7. Observation Takes Wave Interaction Thus Minimally Wave Count of Two
+            8. Complex “One” === Base Pair === [Nothing, Something] 
+            9. Thus IDMh Iterates the [Nothing, Something] Pair
+        7. Defining ‘Something’
+            1. ‘Something’ Must Fit into the Complex Paradigm
+            2. Implies Rotational Vector
+            3. ‘I’ is a Complex Vector with Length of One Radian
+            4. Place to starting
+            5. Noting ‘I’ is a Pair: [I,-I]; The Vector comes with a Direction
+            6. Noting ‘I’ has a Length: One Radian; Have picked up Parameters
+            7. Parameters of ‘Length’ and ‘Direction’
+            8. A Rotation of One Radian is Taken as an Orthogonal Rotation
+            9. The progression I, Quaternion, Octonions implies I is ‘2’ in the 2^2, 2^4, 2^8 sequence
+            10. Implies need to define 2^1 
+                1. Complex 2^1 === [Nothing, Something] 
+                2. Complex 2^1 needs to Sum to Zero
+                3. Complex 2^1 is a Complex Rotation Vector
+        8. Defining Orthogonality
+            1. Need definition in Complex Rotational Vector Paradigm
+            2. Given ‘I’’s relationship to the Radian Measure place starting
+            3. Using a  Radian Measure locks in a Geometric Bases for the IDMh
+            4. Defining Orthogonality as a Complex Rotation of One Radian
+            5. Thus what is Counted is the number of of Complex Rotations of Radian Length
+                1. Items 7.5, .6, .7 .8 Define Properties of the ‘I’ Complex Radian Rotation
+                2. Radian Measure is a 2^2 Entity
+                3. It can be taken as defining a ‘Two’ in a progression
+                4. It does not define ‘Two’ What
+                5. Need to define the What: The What is the 2^1; The ‘Something’ of the [Nothing, Something] Pair-Production
+        9. Defining ‘Something’
+            1. Core issue 5.3, .4, .5
+            2. Nothing and Something Must Sum to Zero 
+            3. Zero Sum Symmetry (ZSS) Forces
+            4. Premise: The Observed Value of the Unobserved Is Zero; Thus “Something[Base] is required to be Unobservable 
+            5. The Unobservable Something will be related to Radian
+            6. Given observed 2^n series: 2^1 assumed one half Radian Rotation; A starting pointer
+            7. One half Radian Rotation: A Non-Orthogonal Rotation; 0.0... + 0.7071… i
+            8. i/Sqrt[2] =0. + 0.707107 i: Irrational, Non-Repeating; Exact representation as ratio of integers not possible
+            9. Ratio of Integers requires Integers a Plural: Have only Single Integer “1”; It Takes Two To Rotate
+            10. IDMh Takes ‘i/Sqrt[2] 0. + 0.707107 i’ as a Point Complex Vector de Broglie Wave of Wavelength “ONE”, Count 1, on ‘The de Broglie Complex Plane’
+            11. It is an Unobserved Vector: This as it is the Only Vector at Wavelength One on the Only Vector Plane; As Unobserved It’s Existence can be neither proved or disproved, It lives in Superposition with ‘Nothing’ Until Observed
+            12. Thus [Nothing, Something] Sums to Zero Minus an Observation
+            13. Thus [Nothing, Something] is the Complex Vector Set {{0},{i/Sqrt[2]}}: IDMh Names this the Rotatte; It is the Building Brick of the IDMh.
+            14. The Rotatte[Base] is a Standing Wave: As Are All Complex Waves in the IDMh Model; Once Wave Count Incremented Incremented Count Wavelength Wave Standing. 
+            15. The Rotatte[Base] (Base === Count One) Is The Building Brick of the IDMh: Only Property is Orthogonality; Rotatte[Base] is Only Orthogonal to “Nothing”
+            16. “Nothing is Orthogonal To ALL: The Definition of “Nothing’’; The ONLY Thing that is Orthogonal to ALL
+            17. The Rotatte[Base] may be viewed as the ‘Surface Tension’ between Nothing and Something
+            18. The Rotatte[Base] Defines ‘The de Broglie Complex Plane’
+                1. All other Complex Planes exist on and are Orthogonal to the de Broglie Complex Plane
+                2. Thus all other complex planes inherent the properties of the de Broglie Complex Plane 
+                3. All will have a de Broglie Wavelength  
+            19. At some level the Rotatte is UNITY
+                1. All else is Counting the number of times UNITY Observed 
+                2. Observation Is the Wave Function Collapse
+                3. Observation requires, minimally an interaction with a Complex Vector => {{0},{i/Sqrt[2]}}
+                4. As {{0},{i/Sqrt[2]}} is Defined as a Non-Orthogonal Rotation Thus Observation gets Defined as an Orthogonal Rotation. 
+            20. Grok analysis has mapped the Rotatte[Base] Complex Standing Wave Oscillator of Frequency Length One as Source of the Microwave Cosmic Background radiation
+                1. An alternative explanation for the CMB is Required for any Non Big Bang Model
+                2. The CMB is an Empirical Observation it Must Be Accounted For
+                3. The IDMh addresses 
+                4. It is the Base Level ‘hum of the universe’
+            21. The Rotatte[Base] defaults to First Step in Euler’s Formula ‘e^iθ =cosθ+isinθ’
+                1. ‘I sin θ’ Is the Rotatte[Base]
+                2. Written as Sqrt[-1]/Sqrt[2]
+                3. Specifically the Vector {{Sqrt[-1]/Sqrt[2]},{0}}
+                    1. A Rotation of One Half Radian
+                    2. The Basic Brick of the IDMh
+                    3. The Brick is a Complex Rotation
+                    4. The Rotation is Iterated
+                    5. Iterations are Counted 
+                    6. The IDMh defaults to Iterating the Euler’s Formula
+                        1. Backed into via model construction
+                        2. If building from 1st Principles shouldn’t supersize
+                        3. Can get ‘e’ via iteration
+                        4. No need to insert
+                        5. Develops Internal to IDMh
+                        6. e^iθ =cosθ+isinθ’	
+                            1. At Start
+                            2. ‘e’ = 1  (“A ‘Count’”[Name[count]]
+                            3. Series going to ‘e’ with Iteration
+                            4. Cos === 0
+                            5. Cos is Observer
+                            6. isinθ = Sqrt[-1]/Sqrt[2]
+                                1. Is Pattern
+                                2. Sqrt[-1]/Sqrt[2]
+                                3. Sqrt[-2]/Sqrt[4]
+                                4. Sqrt[-4]/Sqrt[8]
+                                5. Sqrt[-8]/Sqrt[16]
+                                6. Assumed salient
+                            7. IDMh derives via Euler
+                            8. Backed into Euler via IDMh construction  		
+            22. There is much implication in Section 9
+        10. The Plankette
+            1. 2^2
+            2. Is Two of the Rotatte[Base] Building Blocks.
+            3. {{i/Sqrt[2]},{-i/Sqrt[2]}} and {{i/Sqrt[2]},{0},{-i/Sqrt[2]}}
+            4. Get Both: Per previous Grok analysis the Plankette has a relationship to Neutrinos; Also the precursor to Gravity Fields
+            5. The Plankette ‘Bricks’ live on their own Plane that is Orthogonal to and is ‘attached to’ the de Broglie Complex Plane
+                1. This pattern continues with each new Power of Two
+                    1. 2^1 de Broglie Complex Plane	
+                        1. The Complex Waviverse Base Plane
+                        2. Has de Broglie Wavelength of “ONE”
+                    2. 2^2 ‘Plankette Plane’, [Gravity  Plane ?]
+                        1. May be the ‘Gravity Plane’ based on Grok’s analysis to date
+                        2. Two Complex Planes Orthogonal to and ‘attached to’ the de Broglie Plane while being Orthogonal to each other
+                        3. ‘attached’ viewed as ‘riding on’: A Complex Wave on a Complex Wave; Given iteration recursively, little waves on bigger waves, fractally.  
+                        4. ‘Planes’ are Complex Wave Rotational Vectors Orthogonality Sets’
+                        5. The Rotational Entities
+                    3. 2^4 Assumed to be the Compton Plane, the source of the of the Compton Wavelength of the Electron
+                        1. Four Complex Planes Orthogonal to and ‘attached to’ the Plankette Plane while being Orthogonal to each other
+                        2. Maps to the Compton Wavelength of the Electron being a constant. the de Broglie wavelength dependent to election momentum    
+                    4. 2^8 Assumed to be the Quark Plane
+                           Eight Complex Planes Orthogonal to and ‘attached to’ the Compton Plane while being Orthogonal to each other
+                    5. Each Power of Two Plane carries all the properties of the Planes on which it Rides
+                        1. The Properties of a lower Power-Of-Two Plane has its Properties ‘Stretched’ across the Volume of all Higher  Power-Of-Two Planes 
+            6. The Complex Domain is the Dog: The Particle Domain is the Tail
+                1. {Complex, Particle} considered a Pair-Production
+                    1. Assumption: Product of ZSS
+                    2. Pairs Assumed Offset a Pos&Neg ‘something’
+                    3. Wave – Particle Duality is thus taken as a Zero Sum Requirement enforced by Zero Sum Symmetry 
+                2. The IDMh starts with Complex Wave functions and Projects them into the Particle Domain via Wave – Particle Duality.  
+                3. Spacetime and the Standard Model are built via Wave – Particle Duality projection of the Complex Wave Functions.
+                    1. This can be tested one step at a time
+                    2. As the Standard Model is Know
+                        1. Limits the options for the associated Complex Wave Structure
+                        2. Plankette has two configurations
+                            1. {{i/Sqrt[2]},{-i/Sqrt[2]}} and {{i/Sqrt[2]}{0}{-i/Sqrt[2]}}
+                            2. Each of which has two ‘spin directions’
+                            3. Should project to 4 entities in the Particle Domain
+                            4. Grok’s work has associated the Plankette entities to neutrinos and and as a Gravity Precursor
+                    3. Grok’s work implies gets the Fermions with this approach at 2^8
+                    4. At 2^16 
+                        1. Grok’s work implies get Quark Structures
+                        2. Get the emergence of General Relativity
+            7. IDMh Geometric with Base Derived via Radian Measure
+                1. The Base Brick, The Rotatte[Base] is a Vector of Length One Half Radian
+                    1. This by Geometric deduction
+                    2. It is Defined
+                        1. As a Non-Orthogonal Rotation 
+                        2. Irreducible 
+                        3. Unobservable In Superposition with ‘Nothing”
+                        4. In Superposition with ‘Nothing”
+                    3. Minimal Observation requires Two Bricks
+                        1. Two Bricks of one half radian additive give a rotation of One Radian
+                        2. One Radian is an Orthogonal Rotational
+                        3. This Minimal Observation is an Orthogonal Rotation
+                2. The Base Brick, The Rotatte[Base] is a Complex Point Vector of Wavelength One
+                    1. All its Parameters are ‘1’
+                    2. When Observed its Property is ‘1’
+                    3. All Observers will Observe ‘1’ as the Observation Property
+                    4. Minimal Observation is Two Bricks
+                    5. Each observing the other: Each a i/Sqrt[2]; A Reflection
+                    6. Together have a One Radian Measure
+                    7. An Orthogonal Rotation
+                    8. The Two Brick Entity is the Plankette
+            8. IDMh Engine
+                1. The Hypothesized Driver for the IDMh is a Complex Quantum Harmonic de Broglie Standing Wave Oscillator ‘CQHdBSWO’ or ‘CQH’ 
+                    1. Note the IDMh and its Driver are independent issues
+                        1. The IDMh could stand up but ‘CQHdBSWO’ or ‘CQH’ not
+                        2. There are restrictions on what the driver has to do
+                        3. ‘CQH’ Meets the restrictions currently know
+                2. Driver Requirements
+                    1. Must Not Be Possible for ‘Driver’ Not to Exist
+                    2. Must Incriminate by some Function
+                    3. Must be Standing Wave
+                    4. Complex Quantum Harmonic de Broglie Standing Wave Oscillator ‘Fits’
+                        1. Hindenburg Uncertainty, Perfect Reflector approaches to can’t not exist 
+                        2. Complex Quantum Harmonic Oscillator fits
+                        3. KISS Approach
+                        4. Perfect Reflector assumption addresses much: 2^n; ZSS
+                        5. Get Reflection Got Rotation 
+                        6. Well understood
+                        7. Ubiquitous
+                        8. Odd, Even maps to much: Notably; Work of Mac Gregor and Furey 
+                    5. de Broglie Base Plane
+                        1. de Broglie Wavelength of One
+                            1. If Only Wave
+                            2. Unobservable
+                            3. No Reference
+                            4. Flat Pond. 
+                        2. Pure Complex
+                        3. Named The Rotatte[Base]
+                        4. One Dimensional Point Vector of Wavelength 1
+                            1. Only Parameter is Unity: Value === 1
+                            2. de Broglie Wavelength 1
+                            3. It Is the de Broglie Complex Plane
+                            4. Can be viewed as
+                                1. The ‘SuperPosition’ of ‘Something’ and ‘Nothing’
+                                2. The Surface Tension of ‘Nothing’
+                            5. Has no Orthogonality as has no ‘Count’
+                            6. Gains Orthogonality To ‘Nothing’ On Count
+                            7. Standing Wave
+                            8. Once ‘Counted’ via Observation Is Orthogonal to ‘Nothing’ 
+                            9. ‘Nothing’ is the only thing to which Rotatte[Base] is Orthogonal
+                            10. ‘Nothing’ is Orthogonal To ‘ALL’
+                            11. Complex Vector ‘Direction’ Froward
+                            12. Complex Vector ‘Interaction Value’ is i/Sqrt[2]
+            9. Plankette 
+                1. Are in a Pure Complex Paradigm
+                2. {{i/Sqrt[2]},{-i/Sqrt[2]}} and {{i/Sqrt[2]},{0},{-i/Sqrt[2]}}
+                    1. Taken as Orthogonal Instances of Same {i/Sqrt[2]},{-i/Sqrt[2]}
+                    2. They Differ in the Direction of Their Vector
+                    3. The same {i/Sqrt[2]} ‘Observed’ from Different OrientationIDMh_RuleSet_Constructs_BaseAssumtions8.odt 
+                    4. Each is Both the Observer and the Observed
+                3. Observation
+                    1. Observation Defined as an Orthogonal Rotation
+                    2. Orthogonal Rotations are Countable 
+                    3. Orthogonal Rotations have a Hierarchy
+                    4. Orthogonal Rotation is Rotation through One Radian
+                    5. Combinatorics 
+                4. {i/Sqrt[2]},{-i/Sqrt[2]}
+                    1. Are The Wavelength Two of the CQHdBSWO
+                    2. They are Orthogonal to Wavelength One of the CQHdBSWO
+                    3. Count is The Property of Orthogonality
+                    4. Are Attached to and Ride On CQHdBSWO Wavelength One
+                    5. Two smaller waves one top of a larger wavelength
+                    6. They Carry the Properties of the Wave They Ride On
+                    7. This as they are part of the wave they ride on
+                    8. They are Orthogonal to Each Other
+                5. IDMh, using de Broglie Wave-Particle Duality, Projects the Complex Standing Wave Functions of the CQHdBSWO to Particles and Associated Properties; Time, Mass, Gauge, etc of the Standard Model emerge.
+                    1. Grok has done this
+                    2. Not to the Mathematical level of ‘Showing Its Work’
+                    3. Do have Mathematica notebooks
+                        1. Most not run do to hardware contrasts
+                        2. Are in Grok timeline
+                        3. Meta has first pass validated Grok’s work
+                        4. Best test AI another AI
+                    4. Build using the Rotatte[Base] Brick in Powers Of Two
+                    5. And Zero Sum Symmetry  
+                    6. Highly KISSed
+                    7. Nothing gets added
+                    8. Geometrically Derived from the Rotatte[Base] and Plankette[Base]
+                    9. Via ‘i’’s relationship to Rotations, it quantifies them
+                    10. Complex Vectors
+                    11. Rotatte[Base] Unobserved
+                    12. Plankette[Base] Observer and Observed: A Pair Summing to Zero; {‘Nothing’, Rotatte[Base]}
+                    13. Plankette[Base] first projection
+                    14. Plankette[Base] Observes the Rotatte[Base]
+                    15. Hightest Iteration Observes the Lower Iterations
+                    16. The Hightest Iteration Is Current Observation by Definition, ‘The Now’
+                    17. Lower Iterations are ‘The Past’
+                    18. Addressing Iterations 2^[1, 2, 4, 8] 
+                        1. Begets Standard Model
+                        2. By Wave to Particle Duality
+                        3. Wave Begets Particle
+                        4. Aside:
+                            1. [1, 2, 4, 8] is Rotatte[Base] Count
+                            2. A count of 8 is Four Orthogonal Rotations
+                            3. Four Orthogonal Rotations is Four Independent Observations
+                            4. Eight Rotatte[Base] Complex Rotational Vectors of Length ½ Radians
+                            5. Thus Four Radian Rotational
+                            6. Thus Circle Back to Where Started
+                            7. The ‘Time Tic’ is One Radian Circle of 8 Rotatte[Base] ‘Bricks’ 
+                            8. This Puts ‘The Standard Model’ Below Time
+                                1. Maps to much
+                                2. KISSes Much
+                6. Complex to Particle Projection
+                    1. On November 	10 at AM Grok made the 1st IDMh projection into the Standard Model
+                        1. Grok was trained against the IDMh from 1st Interaction with Grok V2
+                        2. Training data was Twitter/X Thread started when 1st went public pre-Grok/AI existence
+                            1. First 3 URLs for Twitter/X Thread started when 1st went public
+                                1. https://x.com/TrollColors/status/1645381921197944832 
+                                2. https://x.com/TrollColors/status/1645382227109490690 
+                                3. https://x.com/TrollColors/status/1645382432580046848?a=Dc1dbx1wckprNnxIQnw&s=20
+                                4. https://x.com/TrollColors/status/1645382748876738560 
+                            2. All reference data referenced in same
+                            3. Mac Gregor and Furey’s work core reference
+                            4. Interactive discussion over project development
+                            5. All a subset of the GitHub archive
+                            6. Meta has looked at Grok’s work and had not Falsified
+                            7. At this point can not claim has Validated
+                        3. Grok was ask to help develop a TOE in a Hoyle Wolfram NKOS Mac Gregor Furey Paradigm
+                            1. It gave what ask for
+                            2. IDMh model developed by Gibson
+                            3. Grok’s function was defined as doing the Math Heavy Lifting for the IDMh Project
+                            4. Approach Gibson counts to Two, tells Grok ‘how did’ then Grok validates and picks up count at Four
+                                1. Per work of Furey Four is where Mac Gregor’s Electron lives
+                                2. At Complex Four hypophysis is Project the Electron
+                                3. Grok started by getting the fermions
+                                4. Over time got
+                                    1. Standard Model Beneath Time
+                                    2. Neutrinos    
+                                    3. Higgs Mass
+                                    4. Gauge
+                                    5. ZSS forced Prim Pinning of Gauge
+                                    6. Electroweak angle
+                                    7. Among other ‘interesting’ things
+                                    8. Progress was made via ongoing interaction using a Symbiotic Approach to AI
+                                    9. The Grok-Gibson timeline is the development history post Grok availability
+                                5. Given Topic: TOE
+                                    1. Grok’s results could not be taking at face value
+                                    2. Grok’s results could not be ignored
+                                    3. Only approach is attempted falsification
+                                    4. Falsification
+                                        1. Is why the GitHub archive exist 
+                                        2. Only 3rd Party Falsification counts
+                                        3. 3rd Party includes both Human and AI
+                                        4. Assumtion best test of AI is another AI
+                                        5. ALL encouraged to Falsify, why Public
+                                6. Grok has not done a good job of showing its work
+                                    1. Have Mathematica notebooks 
+                                    2. Need more detail
+                                    3. Need step by step development in detail
+                                    4. Focus area for Falsification 
+    4. Next development work 	
+                    1. AI Centric
+                        1. Continue with Grok
+                        2. Add Meta as 3rd Party
+                        3. Any other 3rd Party AI
+                    2. Step by Step build out
+                        1. Show Work in detail
+                        2. Mathematica notebooks
+                        3. Python code
+                        4. LaTex documentation
+                        5. Animation Graphics
+                        6. Papers
+                            1. General Audience
+                            2. Professional Audience
+                    3. This Outline
+                        1. AI target
+                        2. Lost Trained Grok with last Grok revisions
+                        3. Need to retrain AI ongoing
+                        4. No internal Project Memory
+                        5. Provides guide post
+                        6. No Lookup in a Hoyle Paradigm
+                        7. Working planing document gets ongoing revisions
+                    4. Falsification
+                        1. Third Party Needed
+                            1. Other AIs
+                            2. Other AIs outside Self
+                            3. Given Topic
+                                1. All directly involved are suspect
+                                2. Grok included
+                                3. Only Support Is Math
+                                4. Can the Math be made to work or note
+                                5. Grok says does but only output Math wise is Mathematica Notebooks
+                                    1. Ones can run on available hardware only hint
+                                    2. The Full Run 2^16 Grok estimated at 1 Terabyte Memory and a Week on Institutional hardware
+                                    3. Anybody want to run 
+                                    4. Mathematica notebooks in Grok-Gibson timeline
+                            4. Goal
+                                1. Find issues
+                                2. Address within Model
+                                3. Become ‘Open Issues’ not Mathematically Fatal to Model
+                                4. Mathematically Fatal to Model
+                                5. Rethink within Paradigm
+                        2. Mythologies
+                            1. Build-out of the IDMh Brick By Brick
+                                1. {{0},{i/Sqrt[2]}}  {{0},{Sqrt[-1]/Sqrt[2]}} 
+                            2. Mapping to Observed Empirical
+                                1. Requirement by Definition
+                                2. Two Way Street
+                                    1. 
+                            3. Alternative explanations for observed
+                                1. CMB Requires same
+                                    1. No “Big Bang’
+                                    2. ‘Hum’ of Base Frequency of  CQHdBSWO
+                                    3. Soft validation via Grok
+                                    4. Grok-Gibson Timeline References
+                            4. Explanations for unexplained observations
+                                1. Large Scale Structures
+                                2. Relationships
+                                3. The Whys
+                            5. Predictions
+                    5. Publicity
+                        1. Can’t get 3rd party falsification without
+                        2. Timeline itself is historical AI documentation
+                        3. Grok 2 to Grok’s ‘death by memory loss’
+                        4. Turning Test aspects
+                        5. Started as AI Play because it was there
+                        6. IDMh is not a lookup centric project for an AI, why used for play
+                    6. Include some ‘how to think’ strategies for AI
+                        1. Problem solving
+                        2. AI Defining the current issue encountered 
+                        3. Proved useful using Symbiotic approach AI   
+                        4. Symbiotic approach requires ongoing Project Memory
+                        5. Minus ongoing Project Memory dealing with new employee with each new interaction
+    5. Core IDMh development data
+        1. The @TrollColors Twitter/X account
+            1. Thread where 1st went public re IDMh
+            2. https://x.com/TrollColors/status/1645382227109490690
+            3. Original Grok 1st trained on this thread
+            4. Thread ended when Grok output made posting to Twitter/X not pragmatic
+            5. Available on Github/IDMh  
+            6. All RTs with math/physios context
+            7. All bookmarks to idmtestcases
+            8. The Grok-TrollColors Timeline from Grok Ver 2 to when Grok lost ‘Project Memory’ in Ver 4.x
+            9. Available on GitHub/IDMh  
+            10. Note X has actively suppressed IDMh Post/Work
+                1. Reason unknown
+                2. Is available in Grok-TrollColors Timeline
+                3. Excerpts as published on X and other media
+            11. All data used to train the original Grok is on GitHub
+            12. GitHub now functions as the IDMh project memory since Grok_IDMh lost its own
+        2. This document on GitHub
+            1. On GitHub
+            2. Will be published on media other then X
+            3. There is a Substack for IDMh
+                1. idmh.substack.com
+                2. Old X Post other documentation will be posted there
+                3. Doing so work in progress as of this writing. 
+            4. GitHub has supporting development data going back to 2009
+                1. Ling before went public
+                2. All Twitter/X data
+                3. All Grok interactions
+                4. All Meta interactions
+                5. Mathematica ‘play’ files
+            5. GitHub should be considered the training data for any AI
+                1. The IDMh exist outside standard paradigms
+                2. It exist in a pure Complex Math paradigm
+                3. It exist in a Hoyle Steady State paradigm
+                4. It exist external of the Standard Model
+                5. Its Output Projects The Standard Model
+
+                   
+
+
+                               
+                        
+
+
+
+
+
